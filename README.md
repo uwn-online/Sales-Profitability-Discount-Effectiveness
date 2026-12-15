@@ -81,6 +81,14 @@ ZoomCharts visuals provide interactive cross-filtering and hierarchical drill-do
 
 ![Power BI Semantic Model](assets/star%20schema.png)
 
+## Key DAX Measures
+
+Reusable DAX measures support financial reconciliation, profitability analysis, discount effectiveness, returns and operational cost efficiency.
+
+The calculations demonstrate measure branching, filter context management, variables, safe division and dynamic KPI reference labels.
+
+[View Key DAX Measures](dax/key-measures.md)
+
 ## Business Recommendations
 
 1. **Optimise campaign expenditure.** Review loss-making campaigns, establish minimum profitability thresholds and redirect promotional investment towards commercially viable activities.
@@ -93,7 +101,7 @@ ZoomCharts visuals provide interactive cross-filtering and hierarchical drill-do
 
 5. **Rebalance the product portfolio towards profitable growth.** Review low-margin Electronics products and consider contribution margins alongside demand when allocating inventory, marketing and merchandising resources.
 
-Illustrative scenarios in the full case study estimate approximately €30.1k in potential direct cost savings from campaign and product cost optimisation, alongside €29.2k in potential revenue leakage avoided through discount and refund reduction. These are conditional estimates across the combined trading periods, not realised savings or equivalent increases in profit.
+Illustrative scenarios in the full case study estimate approximately €30.1k in potential direct cost savings from campaign and product cost optimisation, alongside €29.2k in potential revenue leakage avoided through discount and refund reduction. These are conditional estimates across the combined trading periods, not realised savings or equivalent profit increases.
 
 ## Tools & Skills
 
